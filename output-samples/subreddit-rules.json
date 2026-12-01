@@ -1,0 +1,109 @@
+{
+  "rules": [
+    {
+      "priority": 0,
+      "short_name": "No showcase posts",
+      "description": "Due to an increase of showcases featuring AI content such as working with multiple AI models or wrappers around APIs, this is no longer allowed. Please post your showcases in the appropriate monthly showcase post or a daily thread instead.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>Due to an increase of showcases featuring AI content such as working with multiple AI models or wrappers around APIs, this is no longer allowed. Please post your showcases in the appropriate monthly showcase post or a daily thread instead.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "No showcase posts",
+      "created_utc": 1722664053.0,
+      "kind": "link"
+    },
+    {
+      "priority": 1,
+      "short_name": "\"How do I\", Help, or similar questions belong in r/LearnPython",
+      "description": "If you are about to ask a question about how to do something in python, please check out r/LearnPython.\n\nIt is a very helpful community that is focused on helping people get answers that they understand.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>If you are about to ask a question about how to do something in python, please check out <a href=\"/r/LearnPython\">r/LearnPython</a>.</p>\n\n<p>It is a very helpful community that is focused on helping people get answers that they understand.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "belongs in r/LearnPython",
+      "created_utc": 1652981193.0,
+      "kind": "link"
+    },
+    {
+      "priority": 2,
+      "short_name": "Posts must be relevant to the Python Programming Language",
+      "description": "Please use other subreddits for things that are more generally programmer related, or for things that involve large snakes.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>Please use other subreddits for things that are more generally programmer related, or for things that involve large snakes.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Not related to Python programming language",
+      "created_utc": 1652981193.0,
+      "kind": "link"
+    },
+    {
+      "priority": 3,
+      "short_name": "When posting projects please include both description text and a link to source code",
+      "description": "When posting a project please include an image showing your project if applicable, a textual description of your project including how Python is relevant to it and a link to source code.\n\nWe do not want an arbitrary link that we then have to go read to understand.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>When posting a project please include an image showing your project if applicable, a textual description of your project including how Python is relevant to it and a link to source code.</p>\n\n<p>We do not want an arbitrary link that we then have to go read to understand.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Source code or text description of projects",
+      "created_utc": 1652981193.0,
+      "kind": "link"
+    },
+    {
+      "priority": 4,
+      "short_name": "Project posts must use showcase flairs and must be text",
+      "description": "When posting a project you must use a showcase flair & use a text post, not an image post, video post or similar.\n\nUsing new Reddit you may embed these media types within the post body, including multiple images in one post.\n\nPlease write a bit about your project instead of just dumping links since it will increase the relevance of your project to the Python subreddit.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>When posting a project you must use a showcase flair &amp; use a text post, not an image post, video post or similar.</p>\n\n<p>Using new Reddit you may embed these media types within the post body, including multiple images in one post.</p>\n\n<p>Please write a bit about your project instead of just dumping links since it will increase the relevance of your project to the Python subreddit.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Project posts must use showcase flairs and must be text",
+      "created_utc": 1652981193.0,
+      "kind": "link"
+    },
+    {
+      "priority": 5,
+      "short_name": "Submissions must be descriptive",
+      "description": "Titles for all submissions should describe the topic of the post and offer redditors an idea of what the link or text covers. Vague titles which require clicking through to clarify the subject matter of the post will be removed.\n\nThis also goes for just posting abstract links with no description about what it is you are sharing.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>Titles for all submissions should describe the topic of the post and offer redditors an idea of what the link or text covers. Vague titles which require clicking through to clarify the subject matter of the post will be removed.</p>\n\n<p>This also goes for just posting abstract links with no description about what it is you are sharing.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Submissions must be descriptive",
+      "created_utc": 1652981193.0,
+      "kind": "link"
+    },
+    {
+      "priority": 6,
+      "short_name": "No Paywalled Content",
+      "description": "All shared resources in posts and comments must be freely accessible without payment or subscription. This includes, but is not limited to, articles, courses, tutorials, and code repositories. Redirect paywalled content to anywhere but here.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>All shared resources in posts and comments must be freely accessible without payment or subscription. This includes, but is not limited to, articles, courses, tutorials, and code repositories. Redirect paywalled content to anywhere but here.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Paywall",
+      "created_utc": 1699366031.0,
+      "kind": "all"
+    },
+    {
+      "priority": 7,
+      "short_name": "No Banned Links",
+      "description": "Banned links can include Medium.com and similar content and paywalled content. \n\nLow quality blogs and similar (similar to what is hosted on many Medium.com articles) is not allowed.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>Banned links can include Medium.com and similar content and paywalled content. </p>\n\n<p>Low quality blogs and similar (similar to what is hosted on many Medium.com articles) is not allowed.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Banned Link Sharing",
+      "created_utc": 1707284599.0,
+      "kind": "link"
+    },
+    {
+      "priority": 8,
+      "short_name": "Non-English Language",
+      "description": "To ensure effective communication and ease of moderation within the community, all posts and comments must be in English. All non-English content should translated before posting.\n\nThis is mostly due to the capabilities and time constraints of the moderation staff and the predominance of English-speaking users in our community.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>To ensure effective communication and ease of moderation within the community, all posts and comments must be in English. All non-English content should translated before posting.</p>\n\n<p>This is mostly due to the capabilities and time constraints of the moderation staff and the predominance of English-speaking users in our community.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Non-English language content",
+      "created_utc": 1699780512.0,
+      "kind": "all"
+    },
+    {
+      "priority": 9,
+      "short_name": "Please don't downvote without commenting your reasoning for doing so",
+      "description": "Obviously we can't enforce this one very easily, it more is a level of trust we have in our users. Please do not downvote comments without providing valid reasoning for doing so. This rule helps maintain a positive atmosphere on the subreddit with both posts and comments.",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>Obviously we can&#39;t enforce this one very easily, it more is a level of trust we have in our users. Please do not downvote comments without providing valid reasoning for doing so. This rule helps maintain a positive atmosphere on the subreddit with both posts and comments.</p>\n</div><!-- SC_ON -->",
+      "violation_reason": "Please don't downvote without commenting your reasoning for doing so",
+      "created_utc": 1652981193.0,
+      "kind": "all"
+    },
+    {
+      "priority": 10,
+      "short_name": "Showcases must include required sections",
+      "description": "Showcase posts must have these sections in order to give a good idea for target audience, intended use, goals, etc.\n\n- **What My Project Does**\n- **Target Audience** (e.g., Is it meant for production, just a toy project, etc.\n- **Comparison** (A brief comparison explaining how it differs from existing alternatives.)",
+      "description_html": "<!-- SC_OFF --><div class=\"md\"><p>Showcase posts must have these sections in order to give a good idea for target audience, intended use, goals, etc.</p>\n\n<ul>\n<li><strong>What My Project Does</strong></li>\n<li><strong>Target Audience</strong> (e.g., Is it meant for production, just a toy project, etc.</li>\n<li><strong>Comparison</strong> (A brief comparison explaining how it differs from existing alternatives.)</li>\n</ul>\n</div><!-- SC_ON -->",
+      "violation_reason": "Showcase does not give enough detail",
+      "created_utc": 1708051793.0,
+      "kind": "link"
+    }
+  ],
+  "subreddit": "python",
+  "site_rules": [
+    "Spam",
+    "Personal and confidential information",
+    "Threatening, harassing, or inciting violence"
+  ]
+}
