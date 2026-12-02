@@ -185,7 +185,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-posts.mjs) · [cURL](examples/curl/search-posts.sh) · [Output sample](output-samples/search-posts.json) (57 KB)
+[Node.js](examples/nodejs/search-posts.mjs) · [cURL](examples/curl/search-posts.sh) · [Output sample](output-samples/search-posts.json) (56 KB)
 
 ### Get a post
 
@@ -323,7 +323,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/subreddit-posts.mjs) · [cURL](examples/curl/subreddit-posts.sh) · [Output sample](output-samples/subreddit-posts.json) (48 KB)
+[Node.js](examples/nodejs/subreddit-posts.mjs) · [cURL](examples/curl/subreddit-posts.sh) · [Output sample](output-samples/subreddit-posts.json) (52 KB)
 
 ### Get subreddit rules
 
@@ -389,7 +389,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/trending.mjs) · [cURL](examples/curl/trending.sh) · [Output sample](output-samples/trending.json) (31 KB)
+[Node.js](examples/nodejs/trending.mjs) · [cURL](examples/curl/trending.sh) · [Output sample](output-samples/trending.json) (35 KB)
 
 ### Search subreddits
 
@@ -424,7 +424,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-subreddits.mjs) · [cURL](examples/curl/search-subreddits.sh) · [Output sample](output-samples/search-subreddits.json) (70 KB)
+[Node.js](examples/nodejs/search-subreddits.mjs) · [cURL](examples/curl/search-subreddits.sh) · [Output sample](output-samples/search-subreddits.json) (74 KB)
 
 ### Get a user profile
 
@@ -531,7 +531,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/domain-posts.mjs) · [cURL](examples/curl/domain-posts.sh) · [Output sample](output-samples/domain-posts.json) (78 KB)
+[Node.js](examples/nodejs/domain-posts.mjs) · [cURL](examples/curl/domain-posts.sh) · [Output sample](output-samples/domain-posts.json) (64 KB)
 
 ### List popular subreddits
 
@@ -589,9 +589,9 @@ A real response from `GET /v1/reddit/search/posts`, trimmed to the first items o
       "subreddit_id": "t5_dp6k3k",
       "subreddit_name_prefixed": "r/ClaudeCode",
       "subreddit_type": "public",
-      "subreddit_subscribers": 519108,
-      "score": 150,
-      "ups": 150,
+      "subreddit_subscribers": 519390,
+      "score": 155,
+      "ups": 155,
       "downs": 0,
       "upvote_ratio": 0.84,
       "num_comments": 143,
